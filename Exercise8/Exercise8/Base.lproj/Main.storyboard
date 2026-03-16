@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Exercise8" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lab Exercise 8" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iWI-gx-o7X">
+                                <rect key="frame" x="127" y="63" width="139" height="27"/>
+                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="fill" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="iaM-Su-Azb" layoutMarginsRelativeArrangement="YES">
+                                <rect key="frame" x="66.5" y="106" width="260" height="280"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="tZK-qG-W3R">
+                                        <rect key="frame" x="20" y="20" width="220" height="104"/>
+                                        <subviews>
+                                            <imageView opaque="NO" clipsSubviews="YES" contentMode="scaleAspectFit" translatesAutoresizingMaskIntoConstraints="NO" id="4SU-3i-FaC">
+                                                <rect key="frame" x="55" y="0.0" width="110" height="110"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="110" id="QNC-0H-yM8"/>
+                                                    <constraint firstAttribute="height" constant="110" id="c7T-Ut-w95"/>
+                                                </constraints>
+                                                <image name="George_Brown_College_logo"/>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rD6-sQ-cNu">
+                                                <rect key="frame" x="60" y="122" width="100" height="32"/>
+                                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" style="UICTFontTextStyleTitle2"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="100" id="3aM-Eg-5zK"/>
+                                                    <constraint firstAttribute="height" constant="32" id="bxb-7g-gXQ"/>
+                                                </constraints>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="TIR-DN-5RP">
+                                        <rect key="frame" x="20" y="96" width="220" height="44"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="c0X-Vc-n5K">
+                                                <rect key="frame" x="0.0" y="0.0" width="104" height="44"/>
+                                                <state key="normal" title="-"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="76A-DZ-1Y6"/>
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="minusTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Kjg-p0-6Ta"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pOq-e1-I7N">
+                                                <rect key="frame" x="116" y="0.0" width="104" height="44"/>
+                                                <state key="normal" title="+"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="khw-iy-WEQ"/>
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="plusTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="SDI-8m-MHy"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="horizontal" distribution="fillEqually" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="UUb-v7-WiI">
+                                        <rect key="frame" x="20" y="156" width="220" height="44"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fSS-Us-OkA">
+                                                <rect key="frame" x="0.0" y="0.0" width="104" height="44"/>
+                                                <state key="normal" title="Reset"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="xfk-sJ-cxL"/>
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="resetTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="J9d-kG-GsH"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SaJ-kp-5Ue">
+                                                <rect key="frame" x="116" y="0.0" width="104" height="44"/>
+                                                <state key="normal" title="Step=1"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="44" id="rBb-NM-60B"/>
+                                                </constraints>
+                                                <connections>
+                                                    <action selector="stepButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="4B8-zh-KWA"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <edgeInsets key="layoutMargins" top="20" left="20" bottom="20" right="20"/>
+                                <color key="backgroundColor" systemColor="systemYellowColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="260" id="Z4E-Sq-qra"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="iWI-gx-o7X" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="20" id="Hd2-Nx-1a1"/>
+                            <constraint firstItem="iWI-gx-o7X" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="xcN-7y-3z9"/>
+                            <constraint firstItem="iaM-Su-Azb" firstAttribute="top" secondItem="iWI-gx-o7X" secondAttribute="bottom" constant="16" id="Yw8-1U-sE3"/>
+                            <constraint firstItem="iaM-Su-Azb" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="d6S-Ia-Huh"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="cardView" destination="iaM-Su-Azb" id="n8A-36-s40"/>
+                        <outlet property="countLabel" destination="rD6-sQ-cNu" id="h4M-Vs-HPr"/>
+                        <outlet property="logoImageView" destination="4SU-3i-FaC" id="2y5-6L-2Hh"/>
+                        <outlet property="minusButton" destination="c0X-Vc-n5K" id="3To-17-Kp8"/>
+                        <outlet property="plusButton" destination="pOq-e1-I7N" id="zWc-93-ZOQ"/>
+                        <outlet property="resetButton" destination="fSS-Us-OkA" id="Vh8-3I-nb0"/>
+                        <outlet property="stepMinusTwoButton" destination="SaJ-kp-5Ue" id="R61-Wp-3GZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="130.98591549295776"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="George_Brown_College_logo" width="300" height="300"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemYellowColor">
+            <color red="1" green="0.80000000000000004" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
